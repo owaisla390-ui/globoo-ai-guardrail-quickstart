@@ -18,12 +18,17 @@
     "L2_beneficiary_validation": ["iso_13616_mod97_iban", "strict_corporate_allowlist"],
     "L3_replay_protection": "cryptographic_nonce_mutex",
     "L4_payload_canonicalization": ["nfkc_normalization", "bidi_strip", "shannon_entropy_check"],
-    "L5_executive_quorum": {
+        "L5_executive_quorum": {
       "threshold_usd": "10000.00",
       "signature_algorithm": "Ed25519",
+      "quorum_policy": "1-of-2_failover",
+      "authorized_signers": ["CFO_PRIMARY", "DEPUTY_CFO_BACKUP"],
+      "fail_closed_ttl_seconds": 600,
+      "on_timeout": "EXPIRED_AUTO_CANCELLED",
       "dispatch_channels": ["slack", "whatsapp", "email"],
       "one_time_lock": "redis_setnx"
     },
+    
     "L6_audit_ledger": {
       "hash_chain": "sequential_hmac_sha256",
       "compliance_export": ["SOX", "SOC2"]
