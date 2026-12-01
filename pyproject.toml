@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "globoo-ai-guardrail"
+version = "3.9.0"
+description = "Deterministic ~0.04ms 6-layer pre-execution payout firewall & runnable MCP server for autonomous AI agents."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Owais M.", email = "globooai@gmail.com"}]
+
+[project.scripts]
+globoo-mcp = "mcp_server:main"
