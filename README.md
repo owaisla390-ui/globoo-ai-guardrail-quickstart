@@ -1,4 +1,4 @@
-# GLOBOO AI — Deterministic Pre-Execution Payout Firewall & MCP Server (v3.9.1)
+# GLOBOO AI — Deterministic Pre-Execution Payout Firewall & MCP Server (v7.7.1)
 
 Zero-egress, ~0.04ms deterministic 6-layer execution guardrail and Model Context Protocol (MCP) server for autonomous AI agents interacting with Stripe, SAP S/4HANA, Oracle NetSuite, and ERP payout rails.
 
