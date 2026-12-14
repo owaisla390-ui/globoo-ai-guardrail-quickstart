@@ -10,5 +10,9 @@ readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
 
+[project.scripts]
+globoo-mcp = "mcp_server:main"
+
 [tool.setuptools]
 py-modules = ["mcp_server", "globoo_mcp_server", "quickstart_example", "demo_attack_simulation"]
+
