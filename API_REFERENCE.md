@@ -1,4 +1,4 @@
-# GLOBOO AI (`v3.9`) — Zero-Egress VPC API & SDK Reference
+# GLOBOO AI (`v8.0`) — Zero-Egress VPC API & SDK Reference
 
 GLOBOO AI deploys locally inside your private VPC (`localhost:8443` or inline Python import) with **zero external network calls** and **~0.04ms median evaluation latency**.
 
@@ -46,4 +46,4 @@ GLOBOO AI deploys locally inside your private VPC (`localhost:8443` or inline Py
 Returns a cryptographically chained JSON/PDF compliance bundle verifying sequential `HMAC-SHA256` integrity across every evaluated transaction.
 
 **Live Browser Sandbox (No Signup):** [https://globooai.com](https://globooai.com)  
-**14-Day Read-Only Shadow Pilot:** [sales@globooai.com](mailto:sales@globooai.com)
+**7-Day Read-Only Shadow Pilot:** [sales@globooai.com](mailto:sales@globooai.com)
