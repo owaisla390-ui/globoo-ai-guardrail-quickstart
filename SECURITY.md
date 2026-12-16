@@ -1,7 +1,7 @@
-# Security Architecture & Threat Model — GLOBOO AI (`v3.9`)
+# Security Architecture & Threat Model — GLOBOO AI (`v8.0`)
 
 ## 1. Zero-Egress VPC Deployment Guarantee
-GLOBOO AI is engineered as an air-gapped, zero-egress execution firewall (`globoo_shield_v3.py`) that executes 100% locally inside the customer's private VPC (AWS, GCP, Azure, or on-premise Kubernetes).
+GLOBOO AI is engineered as an air-gapped, zero-egress execution firewall (`globoo_shield_v8.0py`) that executes 100% locally inside the customer's private VPC (AWS, GCP, Azure, or on-premise Kubernetes).
 - **Zero Payload Telemetry:** No IBANs, invoice amounts, vendor names, or ERP records ever leave your infrastructure.
 - **Zero External Runtime Dependencies:** Built on Python 3.9+ standard primitives (`decimal`, `hmac`, `hashlib`, `unicodedata`, `sqlite3`) with optional Redis Lua and PostgreSQL `SERIALIZABLE` connectors.
 
