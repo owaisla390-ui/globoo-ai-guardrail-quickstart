@@ -1,8 +1,8 @@
 """
-GLOBOO AI (v3.9) — Enterprise VPC Integration Quickstart
+GLOBOO AI (v8.0) — Enterprise VPC Integration Quickstart
 Zero-egress deterministic 6-layer execution firewall for AI agents.
 
-Note: Full zero-dependency Python 3.9+ engine (globoo_shield_v3.py) is distributed
+Note: Full zero-dependency Python 3.9+ engine (globoo_shield_v8.0py) is distributed
 via private wheel during your 14-Day Read-Only Shadow Pilot: https://globooai.com
 """
 
