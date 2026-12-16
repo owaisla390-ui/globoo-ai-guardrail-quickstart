@@ -1,4 +1,4 @@
-# GLOBOO AI (`v3.9`) — Executive Architecture & ROI Brief
+# GLOBOO AI (`v8.0`) — Executive Architecture & ROI Brief
 
 **Category:** Deterministic AI Execution & Treasury Firewall  
 **Deployment:** 100% Zero-Egress Inside Customer Private VPC (`~0.04ms` median latency)  
@@ -12,7 +12,7 @@ Enterprise engineering teams are wiring autonomous AI agents directly into ERP a
 2. **Unicode & Indirect Prompt Injection:** Malicious invoice metadata can smuggle hidden payout instructions.
 3. **Audit & Compliance Gaps:** External auditors (SOX / SOC2) reject probabilistic "AI says it's safe" logs.
 
-## The Solution: 6 Deterministic Pre-Execution Locks (`globoo_shield_v3.py`)
+## The Solution: 6 Deterministic Pre-Execution Locks (`globoo_shield_v8.0py`)
 1. **L1 — Atomic Decimal Velocity Caps:** Exact Python `Decimal` single-tx and 24h cumulative limits (`Redis Lua CAS` / `PostgreSQL SERIALIZABLE` / `SQLite WAL`).
 2. **L2 — ISO-13616 Mod-97 & Allow-List:** Mathematical IBAN checksum verification + strict beneficiary allow-list.
 3. **L3 — Cryptographic Idempotency Lock:** Nonce + mutex enforcement against duplicate execution.
@@ -22,7 +22,7 @@ Enterprise engineering teams are wiring autonomous AI agents directly into ERP a
 
 ## Commercial Tiers & 14-Day Read-Only Shadow Pilot
 * **FinTech Growth (`$499 / month`):** Single VPC cluster, up to 500k guarded evaluations/mo, 14-Day Free Shadow Pilot.
-* **Enterprise VPC (`$4,999 / month`):** Unlimited private clusters, full `globoo_shield_v3.py` wheel, SAP/NetSuite/Stripe connectors, dedicated Slack/email SLA.
+* **Enterprise VPC (`$4,999 / month`):** Unlimited private clusters, full `globoo_shield_v8.0py` wheel, SAP/NetSuite/Stripe connectors, dedicated Slack/email SLA.
 * **Global Financial Institution (`$25,000 / month`):** Custom HSM/KMS integration, multi-region active-active ledger, custom compliance modules.
 
 **Live Sandbox (No Signup):** [https://globooai.com](https://globooai.com)  
