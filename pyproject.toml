@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "globoo-ai-guardrail"
-version = "7.7.0"
+version = "8.0.0"
 description = "Deterministic Zero-Trust Financial Firewall & Local Stdio MCP Guardrail for AI Agents"
 readme = "README.md"
 requires-python = ">=3.10"
