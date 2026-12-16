@@ -1,5 +1,5 @@
 """
-GLOBOO AI (v3.9) — Local Attack & Policy Simulation Demo
+GLOBOO AI (v8.0) — Local Attack & Policy Simulation Demo
 Demonstrates how deterministic pre-execution locks block unauthorized AI payouts
 before hitting Stripe, SAP, NetSuite, or QuickBooks.
 """
