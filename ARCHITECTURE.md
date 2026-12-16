@@ -12,7 +12,7 @@ The industry's default answer to safety is an LLM-as-a-judge or probabilistic pr
 
 ## A 6-Layer Deterministic Architecture Inside Your VPC
 
-To solve this without sending sensitive financial payloads to a third-party cloud, we engineered **[GLOBOO AI (v3.9)](https://globooai.com)** as a zero-egress execution firewall that runs inline inside your private VPC (~0.04ms median latency):
+To solve this without sending sensitive financial payloads to a third-party cloud, we engineered **[GLOBOO AI (v8.0)](https://globooai.com)** as a zero-egress execution firewall that runs inline inside your private VPC (~0.04ms median latency):
 
 * **L1 — Atomic Exact-Decimal Caps:** Single-tx and 24h cumulative velocity caps using Python `Decimal` backed by atomic `Redis Lua CAS`, `PostgreSQL SERIALIZABLE`, or `SQLite WAL`.
 * **L2 — ISO-13616 Mod-97 & Allow-Lists:** Strict mathematical IBAN checksum validation paired with corporate beneficiary allow-lists.
