@@ -103,7 +103,7 @@ def handle_rpc(req: dict) -> dict | None:
             "result": {
                 "protocolVersion": "2024-11-05",
                 "capabilities": {"tools": {}},
-                "serverInfo": {"name": "globoo-ai-guardrail-mcp", "version": "7.7.0"},
+                "serverInfo": {"name": "globoo-ai-guardrail-mcp", "version": "8.0.0"},
             },
         }
     if method == "notifications/initialized":
